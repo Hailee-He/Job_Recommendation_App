@@ -1,0 +1,13 @@
+# Local secrets
+.env
+.env.local
+
+# Node
+node_modules/
+npm-debug.log*
+
+# macOS
+.DS_Store
+
+# Archived legacy code (kept for reference, not for the new build)
+_legacy_java/
